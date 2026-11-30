@@ -12,6 +12,11 @@ vivado -mode batch -source build.tcl
 OR
 1. Open Vivado -> Create Project -> choose RTL Project (check Do not specify sources at this time).
 2. Under Default Part, select Boards -> search for Nexys A7-100T (or Nexys A7-50T).
+	Category: all
+	Family: Artix-7
+	Package: csg324
+	Speed: -1
+	Part: xc7a100tcsg324-1
 3. Click Add Sources -> Add or create design sources -> add top_system.v.
 4. Click Add Sources -> Add or create constraints -> add nexys_a7.xdc.
 5. In the left Flow Navigator sidebar, click Generate Bitstream (this automatically runs Synthesis and Implementation first).
